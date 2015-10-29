@@ -1,1 +1,1 @@
-Welcome to the naturebank wiki!
+Welcome to the NatureBank wiki!
