@@ -27,7 +27,7 @@ More specifically, NatureBank uses the following software:
 
 Software                   |Release       |Owner/Copyright           |License
 ---------------------------|--------------|--------------------------|-------------
-jQuery                       |1.3        |John Resig                 MIT & GPL
+jQuery                       |1.3        |John Resig                 |MIT & GPL
 jQuery plugins & libraries:|
   qtip                       |1.0        |Craig Thompson             |MIT
   ThickBox                   |3.1        |Cody Lindley               |MIT
